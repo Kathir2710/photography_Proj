@@ -1,0 +1,31 @@
+.about {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  line-height: 1.8;
+}
+.features, .how-it-works {
+  margin: 30px auto;
+  max-width: 700px;
+}
+
+.features ul, .how-it-works ol {
+  line-height: 1.8;
+}
+
+.cta {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn.blue { background: #007bff; }
+.btn.purple { background: #6c63ff; }

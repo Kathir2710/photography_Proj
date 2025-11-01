@@ -1,0 +1,15 @@
+.doorstep {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+.btn.orange {
+  background: #ff7a00;
+  padding: 12px 25px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+}

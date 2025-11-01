@@ -1,0 +1,11 @@
+.products {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.products ul {
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+}
